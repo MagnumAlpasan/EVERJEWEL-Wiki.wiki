@@ -1,2 +1,2 @@
-## THIS IS WIP, SO DON'T CLICK YET
+## (THIS IS WORK IN PROGRESS, SO DON'T CLICK YET)
 [![](https://cdn.discordapp.com/attachments/430976562838634519/820930385168826419/unknown.png)](https://en.wikipedia.org/wiki/Shariki)[![](https://cdn.discordapp.com/attachments/430976562838634519/820929166974255124/unknown.png)](https://bejeweled.fandom.com/wiki/Elite_Technique)
