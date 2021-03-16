@@ -25,4 +25,15 @@
 * [Bejeweled Blitz (Neo-Blitz, 2018-Present)](https://bejeweled.fandom.com/wiki/Bejeweled_Blitz)
 * [Bejeweled Champions (2020)](https://en.wikipedia.org/wiki/Bejeweled_(series))
 
+###  Zoo Keeper / ZOOKEEPER(formerly known as "Zooo" and "Zoo Puzzle")
+* [Zoo Keeper(Original Flash Game, 2002)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [ZOOO (Arcade, 2003)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [SuperLite 2000 Series: ZOOO / ZOO Puzzle (PS2 & GBA Port, 2003)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper(Nintendo DS, 2004)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper Active(????)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper (Java, ????)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper DX (iOS & Android, 2011)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper DX (Flash mixi, ????)](https://mixi.jp/view_community.pl?id=4731662)
+* [Zoo Keeper 3D (3DS, 2012)](https://mixi.jp/view_community.pl?id=4731662)
+
 
