@@ -34,6 +34,9 @@
 * [Zoo Keeper (Java, ????)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
 * [Zoo Keeper DX (iOS & Android, 2011)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
 * [Zoo Keeper DX (Flash mixi, ????)](https://mixi.jp/view_community.pl?id=4731662)
-* [Zoo Keeper 3D (3DS, 2012)](https://mixi.jp/view_community.pl?id=4731662)
+* [Zoo Keeper Battle (Web Browser Game, 2012)](https://mixi.jp/view_community.pl?id=2799535)
+* [Zoo Keeper 3D (3DS, 2012)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper Battle (Mobile, 2012)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+
 
 
