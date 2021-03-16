@@ -15,3 +15,14 @@
 * [Bejeweled Blitz (Standalone App, 2010-2011)](https://bejeweled.fandom.com/wiki/Bejeweled_Blitz)
 * [Bejeweled 3(2010)](https://bejeweled.fandom.com/wiki/Bejeweled_3)
 * [Bejeweled Blitz LIVE(Xbox 360, 2011)](https://bejeweled.fandom.com/wiki/Bejeweled_Blitz_Live)
+
+**Electronic Arts Era(2011-Present)**
+* [Bejeweled / Bejeweled Classic (iOS, 2011)](https://bejeweled.fandom.com/wiki/Bejeweled_Classic)
+* [Bejeweled Blitz (Normal Blitz, 2011-2018)](https://bejeweled.fandom.com/wiki/Bejeweled_Blitz)
+* [Bejeweled Legend (Japan-Only, 2012-2013)](https://bejeweled.fandom.com/wiki/Bejeweled_Legend)
+* [Bejeweled / Bejeweled Classic (Android, 2013)](https://bejeweled.fandom.com/wiki/Bejeweled_Classic)
+* [Bejeweled Stars (2016)](https://bejeweled.fandom.com/wiki/Bejeweled_Stars)
+* [Bejeweled Blitz (Neo-Blitz, 2018-Present)](https://bejeweled.fandom.com/wiki/Bejeweled_Blitz)
+* [Bejeweled Champions (2020)](https://en.wikipedia.org/wiki/Bejeweled_(series))
+
+
