@@ -12,4 +12,6 @@
 
 **[Before Bejeweled](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
 
+**[EVERJEWEL Open Source](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
+
 **[Discord Server](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
