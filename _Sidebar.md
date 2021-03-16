@@ -1,1 +1,1 @@
-Bruh Test
+**[Home](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki)**
