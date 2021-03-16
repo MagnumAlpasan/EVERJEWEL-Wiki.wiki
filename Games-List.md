@@ -37,6 +37,7 @@
 * [Zoo Keeper Battle (Web Browser Game, 2012)](https://mixi.jp/view_community.pl?id=2799535)
 * [Zoo Keeper 3D (3DS, 2012)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
 * [Zoo Keeper Battle (Mobile, 2012)](https://en.wikipedia.org/wiki/Zoo_Keeper_(2003_video_game))
+* [Zoo Keeper (HTML5(Facebook), 2016)](https://kiteretsu.jp/en/projects/html5_games.html)
 
 
 
