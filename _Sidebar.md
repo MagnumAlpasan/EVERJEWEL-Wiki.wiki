@@ -4,7 +4,9 @@
 
 **[Techniques](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
 
-**[Official Models](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
+**[Official Artworks and Models](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
+
+**[Official Merchandise](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
 
 **[Differences](https://github.com/MagnumAlpasan/EVERJEWEL-Wiki/wiki/Games-List)**
 
