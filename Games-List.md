@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/430976562838634519/820908802303590430/EverJewelWikiCover.png)
+![](https://cdn.discordapp.com/attachments/430976562838634519/825664432079372358/EverJewelWikiCover.png)
 
 # GAMES LIST(W.I.P but don't click these links yet)
 
